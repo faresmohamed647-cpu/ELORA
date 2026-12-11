@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Our Abayas Collection — ÉLORA. Elegance in Every Detail.">
+    <meta name="theme-color" content="#2b1a10">
+    <title data-en="ÉLORA | Abaya" data-ar="ÉLORA | العبايات">ÉLORA | Abaya</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&amp;family=Cairo:wght@400;600;700&amp;family=Cormorant+Garamond:wght@500;600;700&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main" data-en="Skip to content" data-ar="تخطَّ إلى المحتوى">Skip to content</a>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu" data-label-en="Menu" data-label-ar="القائمة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+            <a class="brand" href="index.html" aria-label="ÉLORA">ÉLORA</a>
+            <nav id="site-nav" class="site-nav" aria-label="Main navigation" data-label-en="Main navigation" data-label-ar="التنقل الرئيسي">
+                <a data-en="Home" data-ar="الرئيسية" href="index.html">Home</a>
+                <a data-en="Suits" data-ar="البدلات" href="suit.html">Suits</a>
+                <a data-en="Abaya" data-ar="العبايات" href="abaya.html" aria-current="page">Abaya</a>
+                <a data-en="Bags" data-ar="الحقائب" href="bag.html">Bags</a>
+                <a data-en="About Us" data-ar="من نحن" href="about-us.html">About Us</a>
+                <a data-en="Contact Us" data-ar="تواصل معنا" href="contact-us.html">Contact Us</a>
+                <a class="nav-auth" data-en="Sign In" data-ar="تسجيل الدخول" href="signin.html">Sign In</a>
+                <a class="nav-auth" data-en="Sign Up" data-ar="إنشاء حساب" href="signup.html">Sign Up</a>
+            </nav>
+            <div class="header-tools">
+                <span class="hello"></span>
+                <button class="lang-toggle" type="button" lang="ar">العربية</button>
+                <button class="icon-btn cart-btn" type="button" aria-label="Your bag" data-label-en="Your bag" data-label-ar="حقيبتك"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l1 13H5L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><span class="cart-count" data-empty="true">0</span></button>
+                <a class="auth-link signin-link" href="signin.html" data-auth-link data-en="Sign In" data-ar="تسجيل الدخول">Sign In</a>
+                <a class="btn btn--ghost signup-link" href="signup.html" data-en="Sign Up" data-ar="إنشاء حساب" >Sign Up</a>
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="page-banner">
+            <div class="container">
+                <h1 data-en="Our Abayas Collection" data-ar="مجموعة العبايات">Our Abayas Collection</h1>
+                <p data-en="Elegance in Every Detail" data-ar="الأناقة في كل تفصيلة">Elegance in Every Detail</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="toolbar">
+                    <span class="count" data-count-for="#productGrid"></span>
+                    <div>
+                        <label data-en="Sort by" data-ar="ترتيب حسب" for="sort">Sort by</label>
+                        <select id="sort" name="sort">
+                            <option data-en="Featured" data-ar="المميزة" value="featured">Featured</option>
+                            <option data-en="Price: low to high" data-ar="السعر: من الأقل للأعلى" value="low">Price: low to high</option>
+                            <option data-en="Price: high to low" data-ar="السعر: من الأعلى للأقل" value="high">Price: high to low</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="product-grid" id="productGrid">
+            <article class="product" data-id="abaya-velora" data-name="VELORA" data-price="7450" data-img="abaya1.jpg">
+                <div class="product-media">
+                    <img src="abaya1.jpg" alt="Velora abaya — cream set with a wood-toned door behind" loading="lazy" width="736" height="983">
+                </div>
+                <div class="product-body">
+                    <h3>VELORA</h3>
+                    <p class="price"><span data-en="Price" data-ar="السعر">Price</span>: <span>7,450</span> <span data-en="EGP" data-ar="ج.م">EGP</span></p>
+                    <button class="btn add-to-cart" type="button" data-en="Buy Now" data-ar="اشتري الآن">Buy Now</button>
+                </div>
+            </article>
+            <article class="product" data-id="abaya-serene" data-name="SERENE" data-price="8500" data-img="abaya 7.jpeg">
+                <div class="product-media">
+                    <img src="abaya 7.jpeg" alt="Serene abaya — flowing cream abaya with a small bag" loading="lazy" width="736" height="983">
+                </div>
+                <div class="product-body">
+                    <h3>SERENE</h3>
+                    <p class="price"><span data-en="Price" data-ar="السعر">Price</span>: <span>8,500</span> <span data-en="EGP" data-ar="ج.م">EGP</span></p>
+                    <button class="btn add-to-cart" type="button" data-en="Buy Now" data-ar="اشتري الآن">Buy Now</button>
+                </div>
+            </article>
+            <article class="product" data-id="abaya-royal" data-name="ROYAL" data-price="4500" data-img="abaya 2.jpg">
+                <div class="product-media">
+                    <img src="abaya 2.jpg" alt="Royal abaya — long dark burgundy abaya by a pool" loading="lazy" width="736" height="983">
+                </div>
+                <div class="product-body">
+                    <h3>ROYAL</h3>
+                    <p class="price"><span data-en="Price" data-ar="السعر">Price</span>: <span>4,500</span> <span data-en="EGP" data-ar="ج.م">EGP</span></p>
+                    <button class="btn add-to-cart" type="button" data-en="Buy Now" data-ar="اشتري الآن">Buy Now</button>
+                </div>
+            </article>
+            <article class="product" data-id="abaya-velvet" data-name="VELVET" data-price="3500" data-img="abaya 4.jpg">
+                <div class="product-media">
+                    <img src="abaya 4.jpg" alt="Velvet abaya — rust and white abaya" loading="lazy" width="736" height="983">
+                </div>
+                <div class="product-body">
+                    <h3>VELVET</h3>
+                    <p class="price"><span data-en="Price" data-ar="السعر">Price</span>: <span>3,500</span> <span data-en="EGP" data-ar="ج.م">EGP</span></p>
+                    <button class="btn add-to-cart" type="button" data-en="Buy Now" data-ar="اشتري الآن">Buy Now</button>
+                </div>
+            </article>
+            <article class="product" data-id="abaya-aura" data-name="AURA" data-price="5000" data-img="abaya 5.jpg">
+                <div class="product-media">
+                    <img src="abaya 5.jpg" alt="Aura abaya — champagne satin abaya in the wind" loading="lazy" width="736" height="983">
+                </div>
+                <div class="product-body">
+                    <h3>AURA</h3>
+                    <p class="price"><span data-en="Price" data-ar="السعر">Price</span>: <span>5,000</span> <span data-en="EGP" data-ar="ج.م">EGP</span></p>
+                    <button class="btn add-to-cart" type="button" data-en="Buy Now" data-ar="اشتري الآن">Buy Now</button>
+                </div>
+            </article>
+            <article class="product" data-id="abaya-luna" data-name="LUNA" data-price="6000" data-img="abaya 6.jpg">
+                <div class="product-media">
+                    <img src="abaya 6.jpg" alt="Luna abaya — draped beige abaya" loading="lazy" width="736" height="983">
+                </div>
+                <div class="product-body">
+                    <h3>LUNA</h3>
+                    <p class="price"><span data-en="Price" data-ar="السعر">Price</span>: <span>6,000</span> <span data-en="EGP" data-ar="ج.م">EGP</span></p>
+                    <button class="btn add-to-cart" type="button" data-en="Buy Now" data-ar="اشتري الآن">Buy Now</button>
+                </div>
+            </article>
+            <article class="product" data-id="abaya-vera" data-name="VERA" data-price="7500" data-img="posters/vid-abaya-1.jpg">
+                <div class="product-media">
+                    <video controls loop preload="metadata" playsinline poster="posters/vid-abaya-1.jpg">
+                    <source src="vid abaya 1.mp4" type="video/mp4">
+                    <span data-en="Your browser does not support the video tag." data-ar="متصفحك لا يدعم تشغيل الفيديو.">Your browser does not support the video tag.</span>
+                </video>
+                </div>
+                <div class="product-body">
+                    <h3>VERA</h3>
+                    <p class="price"><span data-en="Price" data-ar="السعر">Price</span>: <span>7,500</span> <span data-en="EGP" data-ar="ج.م">EGP</span></p>
+                    <button class="btn add-to-cart" type="button" data-en="Buy Now" data-ar="اشتري الآن">Buy Now</button>
+                </div>
+            </article>
+                </div>
+
+                <div class="cross-links">
+            <a class="btn btn--ghost" data-en="Explore Suits" data-ar="تسوّقي البدلات" href="suit.html">Explore Suits</a>
+            <a class="btn btn--ghost" data-en="Explore Bags" data-ar="تسوّقي الحقائب" href="bag.html">Explore Bags</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>
+                <p class="footer-brand">ÉLORA</p>
+                <p data-en="Luxury &amp; Elegance Fashion Boutique" data-ar="بوتيك أزياء الفخامة والأناقة">Luxury &amp; Elegance Fashion Boutique</p>
+                <p data-en="Elegance in Every Detail" data-ar="الأناقة في كل تفصيلة">Elegance in Every Detail</p>
+            </div>
+            <nav aria-label="Shop" data-label-en="Shop" data-label-ar="التسوق">
+                <h2 data-en="Shop" data-ar="التسوق">Shop</h2>
+                <ul>
+                    <li><a data-en="Suits" data-ar="البدلات" href="suit.html">Suits</a></li>
+                    <li><a data-en="Abaya" data-ar="العبايات" href="abaya.html">Abaya</a></li>
+                    <li><a data-en="Bags" data-ar="الحقائب" href="bag.html">Bags</a></li>
+                </ul>
+            </nav>
+            <nav aria-label="Company" data-label-en="Company" data-label-ar="الشركة">
+                <h2 data-en="ÉLORA" data-ar="ÉLORA">ÉLORA</h2>
+                <ul>
+                    <li><a data-en="Home" data-ar="الرئيسية" href="index.html">Home</a></li>
+                    <li><a data-en="About Us" data-ar="من نحن" href="about-us.html">About Us</a></li>
+                    <li><a data-en="Contact Us" data-ar="تواصل معنا" href="contact-us.html">Contact Us</a></li>
+                    <li><a data-en="Sign In" data-ar="تسجيل الدخول" href="signin.html">Sign In</a></li>
+                    <li><a data-en="Sign Up" data-ar="إنشاء حساب" href="signup.html">Sign Up</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="footer-bottom">
+            <p data-en="© 2026 ÉLORA. All rights reserved." data-ar="© 2026 ÉLORA. جميع الحقوق محفوظة.">© 2026 ÉLORA. All rights reserved.</p>
+            <button class="lang-toggle" type="button" lang="ar">العربية</button>
+        </div>
+    </footer>
+</body>
+</html>

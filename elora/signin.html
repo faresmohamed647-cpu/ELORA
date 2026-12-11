@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Sign in or create your ÉLORA account.">
+    <meta name="theme-color" content="#2b1a10">
+    <title data-en="ÉLORA | Sign In" data-ar="ÉLORA | تسجيل الدخول">ÉLORA | Sign In</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&amp;family=Cairo:wght@400;600;700&amp;family=Cormorant+Garamond:wght@500;600;700&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main" data-en="Skip to content" data-ar="تخطَّ إلى المحتوى">Skip to content</a>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu" data-label-en="Menu" data-label-ar="القائمة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+            <a class="brand" href="index.html" aria-label="ÉLORA">ÉLORA</a>
+            <nav id="site-nav" class="site-nav" aria-label="Main navigation" data-label-en="Main navigation" data-label-ar="التنقل الرئيسي">
+                <a data-en="Home" data-ar="الرئيسية" href="index.html">Home</a>
+                <a data-en="Suits" data-ar="البدلات" href="suit.html">Suits</a>
+                <a data-en="Abaya" data-ar="العبايات" href="abaya.html">Abaya</a>
+                <a data-en="Bags" data-ar="الحقائب" href="bag.html">Bags</a>
+                <a data-en="About Us" data-ar="من نحن" href="about-us.html">About Us</a>
+                <a data-en="Contact Us" data-ar="تواصل معنا" href="contact-us.html">Contact Us</a>
+                <a class="nav-auth" data-en="Sign In" data-ar="تسجيل الدخول" href="signin.html">Sign In</a>
+                <a class="nav-auth" data-en="Sign Up" data-ar="إنشاء حساب" href="signup.html">Sign Up</a>
+            </nav>
+            <div class="header-tools">
+                <span class="hello"></span>
+                <button class="lang-toggle" type="button" lang="ar">العربية</button>
+                <button class="icon-btn cart-btn" type="button" aria-label="Your bag" data-label-en="Your bag" data-label-ar="حقيبتك"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l1 13H5L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><span class="cart-count" data-empty="true">0</span></button>
+                <a class="auth-link signin-link" href="signin.html" data-auth-link data-en="Sign In" data-ar="تسجيل الدخول">Sign In</a>
+                <a class="btn btn--ghost signup-link" href="signup.html" data-en="Sign Up" data-ar="إنشاء حساب" >Sign Up</a>
+            </div>
+        </div>
+    </header>
+
+    <main id="main" class="auth-shell">
+        <div class="auth-visual">
+            <img src="suit 5.jpg" alt="">
+            <div class="auth-visual-caption"><p data-en="Welcome back to ÉLORA." data-ar="أهلاً بعودتكِ إلى ÉLORA.">Welcome back to ÉLORA.</p></div>
+        </div>
+        <div class="auth-panel">
+            <div class="form-card">
+                <h1 data-en="Sign in to ELORA" data-ar="سجّلي الدخول إلى ELORA">Sign in to ELORA</h1>
+                <p class="form-intro" data-en="Enter your details to continue your experience." data-ar="أدخلي بياناتك لمتابعة تجربتك.">Enter your details to continue your experience.</p>
+                <form id="loginForm" novalidate>
+                    <div class="field">
+                        <label data-en="Email address" data-ar="البريد الإلكتروني" for="email">Email address</label>
+                        <input type="email" id="email" name="email" autocomplete="email" required placeholder="you@example.com" data-ph-en="you@example.com" data-ph-ar="you@example.com">
+                        <span class="field-error" aria-live="polite"></span>
+                    </div>
+                    <div class="field">
+                        <div class="label-row">
+                            <label data-en="Password" data-ar="كلمة المرور" for="password">Password</label>
+                            <a data-en="Forgot password?" data-ar="نسيتِ كلمة المرور؟" href="contact-us.html">Forgot password?</a>
+                        </div>
+                        <div class="password-field">
+                            <input type="password" id="password" name="password" autocomplete="current-password" required placeholder="Enter your password" data-ph-en="Enter your password" data-ph-ar="أدخلي كلمة المرور">
+                            <button type="button" class="password-toggle" aria-pressed="false">Show</button>
+                        </div>
+                        <span class="field-error" aria-live="polite"></span>
+                    </div>
+                    <label class="remember"><input type="checkbox" id="remember" name="remember"> <span data-en="Remember me on this device" data-ar="تذكّريني على هذا الجهاز">Remember me on this device</span></label>
+                    <button class="btn btn--block" type="submit" data-en="Sign In" data-ar="تسجيل الدخول">Sign In</button>
+                    <div class="form-status" role="status" aria-live="polite"></div>
+                </form>
+                <p class="form-switch"><span data-en="New to ÉLORA?" data-ar="جديدة في ÉLORA؟">New to ÉLORA?</span> <a data-en="Create an account" data-ar="أنشئي حساباً" href="signup.html">Create an account</a></p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>
+                <p class="footer-brand">ÉLORA</p>
+                <p data-en="Luxury &amp; Elegance Fashion Boutique" data-ar="بوتيك أزياء الفخامة والأناقة">Luxury &amp; Elegance Fashion Boutique</p>
+                <p data-en="Elegance in Every Detail" data-ar="الأناقة في كل تفصيلة">Elegance in Every Detail</p>
+            </div>
+            <nav aria-label="Shop" data-label-en="Shop" data-label-ar="التسوق">
+                <h2 data-en="Shop" data-ar="التسوق">Shop</h2>
+                <ul>
+                    <li><a data-en="Suits" data-ar="البدلات" href="suit.html">Suits</a></li>
+                    <li><a data-en="Abaya" data-ar="العبايات" href="abaya.html">Abaya</a></li>
+                    <li><a data-en="Bags" data-ar="الحقائب" href="bag.html">Bags</a></li>
+                </ul>
+            </nav>
+            <nav aria-label="Company" data-label-en="Company" data-label-ar="الشركة">
+                <h2 data-en="ÉLORA" data-ar="ÉLORA">ÉLORA</h2>
+                <ul>
+                    <li><a data-en="Home" data-ar="الرئيسية" href="index.html">Home</a></li>
+                    <li><a data-en="About Us" data-ar="من نحن" href="about-us.html">About Us</a></li>
+                    <li><a data-en="Contact Us" data-ar="تواصل معنا" href="contact-us.html">Contact Us</a></li>
+                    <li><a data-en="Sign In" data-ar="تسجيل الدخول" href="signin.html">Sign In</a></li>
+                    <li><a data-en="Sign Up" data-ar="إنشاء حساب" href="signup.html">Sign Up</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="footer-bottom">
+            <p data-en="© 2026 ÉLORA. All rights reserved." data-ar="© 2026 ÉLORA. جميع الحقوق محفوظة.">© 2026 ÉLORA. All rights reserved.</p>
+            <button class="lang-toggle" type="button" lang="ar">العربية</button>
+        </div>
+    </footer>
+</body>
+</html>
